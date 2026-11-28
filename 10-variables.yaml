@@ -1,0 +1,8 @@
+- name: greetings
+  hosts: local
+  connection: local
+
+  tasks:
+  - name: print greetings
+    debug: 
+      msg: "hello,{{person_name}}"
