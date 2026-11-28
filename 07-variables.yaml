@@ -1,0 +1,7 @@
+- name: variables from files
+  hosts: local
+  connection: local
+  tasks:
+    - name: print course information
+      debug:
+        msg: "Hi, I am learning {{ course }} from {{ trainer }}, duration is {{ duration }}"
