@@ -1,0 +1,8 @@
+- name: create user
+  connection: local
+  hosts: local
+  become: yes
+  tasks:
+    - name: create user
+      user:  #as this is ansible module ansible it will handle ansible idempotency
+        name: roboshop # useradd roboshop 
