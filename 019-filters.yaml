@@ -2,7 +2,11 @@
   hosts: local
   connection: local
   vars:
-    topics: "Linux, Shell, Ansible, Terraform, Docker"
+    topics: Linux, Shell, Ansible, Terraform, Docker
+    names:
+      - Sivakumar
+      - Reddy
+      - Mettukuru
   tasks:
     - name: print the name
       debug:
@@ -10,4 +14,8 @@
 
     - name: convert string to list
       debug:
-        msg: "Topics are: {{ topics | split(',') }}"
+        msg: "Topics are: {{ topics | split(',') | trim }}"
+
+    - name: convert list to string
+      debug:
+        msg: "Full name: {{ names | join(' ') }}"
